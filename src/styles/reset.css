@@ -1,0 +1,37 @@
+*, *::before, *::after {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+ }
+ 
+ html {
+   font-size: var(--font-size-base, 16px);
+   font-family: var(--font-family, sans-serif);
+   line-height: 1.6;
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+ }
+ 
+ body {
+   background: var(--color-bg, #fff);
+   color: var(--color-text, #000);
+   min-height: 100vh;
+ }
+ 
+ img {
+   max-width: 100%;
+   height: auto;
+   display: block;
+ }
+ 
+ button {
+   font-family: inherit;
+   cursor: pointer;
+   border: none;
+   background: none;
+ }
+ 
+ a {
+   color: var(--color-primary, blue);
+   text-decoration: none;
+ }
